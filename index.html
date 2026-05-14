@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parv Chaudhary - Web Developer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="stylesheet" href="matrix.css" />
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+  <body class="bg-[#010C0B] text-white font-sans">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 w-full bg-[#010C0B] shadow z-50">
+      <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+        <a href="index.html" class="flex items-center space-x-2">
+    <img src="logo3.png" alt="PC Logo" class="h-10 w-auto brightness-110 contrast-125" /></a>
+        <nav>
+          <ul class="flex space-x-6 font-medium text-white">
+            <li><a href="#home" class="hover:text-teal-400">Home</a></li>
+            <li><a href="#skills" class="hover:text-teal-400">Skills</a></li>
+            <li><a href="#about" class="hover:text-teal-400">About</a></li>
+            <li><a href="#projects" class="hover:text-teal-400">Projects</a></li>
+            <li><a href="#resume" class="hover:text-teal-400">Resume</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <!-- Hero Section with Background Video -->
+<section id="home" class="relative h-screen overflow-hidden pt-28">
+  <!-- Background Video -->
+  <video autoplay muted loop playsinline class="absolute top-0 left-0 w-full h-full object-cover z-[-1]">
+    <source src="background.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Overlay Content -->
+  <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center gap-12 h-full">
+    <img
+  src="photo2.jpeg"
+  alt="Profile Photo"
+  class="w-60 h-60 rounded-full object-cover border-4 border-teal-400 shadow-lg"
+/>
+    <div class="z-10">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Hi, I'm Parv Chaudhary</h1>
+      <h2 class="text-xl md:text-2xl text-teal-400 mb-2">Web Developer & Designer</h2>
+      <p class="text-gray-300 mb-6 max-w-lg">Creating beautiful, accessible, and efficient web interfaces for a modern web.</p>
+      <a href="#projects" class="inline-block bg-teal-400 text-black px-6 py-3 rounded-md font-semibold hover:bg-teal-300 transition">View My Work</a>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Skills Overview -->
+    <!-- Skills Overview -->
+<section id="skills" class="relative w-full py-20">
+  <!-- Matrix Background -->
+  <div class="matrix-container absolute inset-0 overflow-hidden z-0">
+    <div class="matrix-pattern" id="matrixPattern"></div>
+  </div>
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-12">Skills</h2>
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6">
+      <!-- HTML -->
+      <div class="bg-[#0d1c19] p-6 rounded-lg hover:scale-105 transition">
+        <div class="text-3xl mb-2 text-center">💻</div>
+        <h4 class="font-semibold text-center">HTML</h4>
+        <p class="text-sm text-gray-400 text-center mb-2">Expert</p>
+        <div class="w-full bg-gray-200 rounded-full h-2">
+          <div class="bg-teal-400 h-2 rounded-full" style="width: 95%"></div>
+        </div>
+      </div>
+
+      <!-- CSS -->
+      <div class="bg-[#0d1c19] p-6 rounded-lg hover:scale-105 transition">
+        <div class="text-3xl mb-2 text-center">🎨</div>
+        <h4 class="font-semibold text-center">CSS</h4>
+        <p class="text-sm text-gray-400 text-center mb-2">Expert</p>
+        <div class="w-full bg-gray-200 rounded-full h-2">
+          <div class="bg-teal-400 h-2 rounded-full" style="width: 90%"></div>
+        </div>
+      </div>
+
+      <!-- JavaScript -->
+      <div class="bg-[#0d1c19] p-6 rounded-lg hover:scale-105 transition">
+        <div class="text-3xl mb-2 text-center">🧠</div>
+        <h4 class="font-semibold text-center">JavaScript</h4>
+        <p class="text-sm text-gray-400 text-center mb-2">Advanced</p>
+        <div class="w-full bg-gray-200 rounded-full h-2">
+          <div class="bg-teal-400 h-2 rounded-full" style="width: 85%"></div>
+        </div>
+      </div>
+
+      <!-- React -->
+      <div class="bg-[#0d1c19] p-6 rounded-lg hover:scale-105 transition">
+        <div class="text-3xl mb-2 text-center">⚛️</div>
+        <h4 class="font-semibold text-center">React</h4>
+        <p class="text-sm text-gray-400 text-center mb-2">Advanced</p>
+        <div class="w-full bg-gray-200 rounded-full h-2">
+          <div class="bg-teal-400 h-2 rounded-full" style="width: 85%"></div>
+        </div>
+      </div>
+
+      <!-- Node.js -->
+      <div class="bg-[#0d1c19] p-6 rounded-lg hover:scale-105 transition">
+        <div class="text-3xl mb-2 text-center">🖥️</div>
+        <h4 class="font-semibold text-center">Node.js</h4>
+        <p class="text-sm text-gray-400 text-center mb-2">Intermediate</p>
+        <div class="w-full bg-gray-200 rounded-full h-2">
+          <div class="bg-teal-400 h-2 rounded-full" style="width: 70%"></div>
+        </div>
+      </div>
+
+      <!-- Git -->
+      <div class="bg-[#0d1c19] p-6 rounded-lg hover:scale-105 transition">
+        <div class="text-3xl mb-2 text-center">🛠️</div>
+        <h4 class="font-semibold text-center">Git</h4>
+        <p class="text-sm text-gray-400 text-center mb-2">Expert</p>
+        <div class="w-full bg-gray-200 rounded-full h-2">
+          <div class="bg-teal-400 h-2 rounded-full" style="width: 90%"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- About Me Section -->
+    <!-- About Me Section -->
+<section id="about" class="py-20 bg-[#010C0B] text-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-12">About Me</h2>
+    <div class="grid md:grid-cols-2 gap-12">
+      
+      <!-- Left Column -->
+      <div>
+        <!-- My Story -->
+        <div class="mb-8">
+          <h3 class="text-xl font-semibold mb-2">My Story</h3>
+          <p class="text-gray-300 leading-relaxed">
+            I'm a passionate web developer who loves transforming creative ideas into functional digital experiences. From designing responsive interfaces to optimizing performance, I thrive on building sleek, user-focused web applications that make an impact.
+          </p>
+        </div>
+        <!-- Education -->
+        <div class="mb-8">
+          <h3 class="text-xl font-semibold mb-2">Education</h3>
+          <div class="bg-[#0e1a18] p-4 rounded-lg border border-teal-400">
+            <p class="font-medium text-teal-300">Bachelor of Technology in Computer Science & Engineering - Data Science</p>
+            <p class="text-gray-400">ABES Engineering College, 2023–2027</p>
+            <p class="text-sm text-gray-500 mt-1">CGPA: 7.57 / 10</p>
+          </div>
+        </div>
+        <!-- Mission Statement -->
+        <div class="mb-8">
+          <h3 class="text-xl font-semibold mb-2">My Mission</h3>
+          <p class="text-gray-300 leading-relaxed">
+            "To create digital experiences that bridge the gap between technology and humanity, making the web more accessible, beautiful, and meaningful for everyone."</p>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div>
+        <!-- Timeline -->
+        <div class="mb-10">
+          <h3 class="text-xl font-semibold mb-4">Experience</h3>
+          <ul class="border-l-2 border-teal-400 pl-4">
+            <li class="mb-6">
+              <div class="text-teal-300 font-medium">Open Source Contributor - GSSoC '25</div>
+              <div class="text-gray-400 text-sm">GirlScript Summer of Code</div>
+              <p class="text-gray-500 text-sm">Contributing to multiple open-source repositories with a focus on frontend and UI improvements.</p>
+            </li>
+            <li>
+              <div class="text-teal-300 font-medium">Web developer Intern</div>
+              <div class="text-gray-400 text-sm">Pinnaclelabs Pvt. Ltd.</div>
+              <p class="text-gray-500 text-sm">Built interactive UI components using htmlcss5 and javascript including API.</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Achievements -->
+        <div>
+          <h3 class="text-xl font-semibold mb-4">Achievements & Certifications</h3>
+          <ul class="list-disc list-inside text-gray-300 space-y-2">
+            <li>AWS Cloud Foundations Certified</li>
+            <li>Python Bootcamp </li>
+            <li>Java Bootcamp</li>
+            <li>Aws academy certificate</li>
+            <li>Alumni Cum Decadal Celebration (AAA)</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+    <!-- Projects / Production Section -->
+<section id="projects" class="py-20 bg-[#071412] text-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-12">Projects</h2>
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-2">
+      
+      <!-- Weather App -->
+      <div class="bg-[#0d1c19] p-6 rounded-lg shadow-lg hover:scale-105 transition">
+        <img src="weather.png" alt="Weather App" class="rounded-md mb-4 h-40 w-full object-cover">
+        <h3 class="text-xl font-semibold mb-2">Weather App</h3>
+        <p class="text-gray-400 mb-4">A responsive weather application that fetches real-time weather data using OpenWeather API with search functionality and location auto-detect.</p>
+        <div class="flex gap-4">
+          <a href="https://forcast-monitor.netlify.app/" class="text-teal-400 hover:underline">Live Demo</a>
+          <a href="#" class="text-teal-400 hover:underline">GitHub</a>
+        </div>
+      </div>
+
+      <!-- Gym App -->
+      <div class="bg-[#0d1c19] p-6 rounded-lg shadow-lg hover:scale-105 transition">
+        <img src="gymwebsite.png" alt="Gym App" class="rounded-md mb-4 h-40 w-full object-cover">
+        <h3 class="text-xl font-semibold mb-2">Gym Tracker App</h3>
+        <p class="text-gray-400 mb-4">A workout tracking app allowing users to log exercises, monitor progress, and set fitness goals. Built using React and Firebase.</p>
+        <div class="flex gap-4">
+          <a href="#" class="text-teal-400 hover:underline">Live Demo</a>
+          <a href="#" class="text-teal-400 hover:underline">GitHub</a>
+        </div>
+      </div>
+
+      <!-- Food Website -->
+      <div class="bg-[#0d1c19] p-6 rounded-lg shadow-lg hover:scale-105 transition">
+        <img src="foodwebsite.png" alt="Food Website" class="rounded-md mb-4 h-40 w-full object-cover">
+        <h3 class="text-xl font-semibold mb-2">Food Website</h3>
+        <p class="text-gray-400 mb-4">A modern, responsive website for food delivery with menu browsing, search, and ordering UI. Optimized for mobile and desktop.</p>
+        <div class="flex gap-4">
+          <a href="#" class="text-teal-400 hover:underline">Live Demo</a>
+          <a href="#" class="text-teal-400 hover:underline">GitHub</a>
+        </div>
+      </div>
+
+      <!-- Stopwatch App -->
+      <div class="bg-[#0d1c19] p-6 rounded-lg shadow-lg hover:scale-105 transition">
+        <img src="stopwatch.png" alt="Stopwatch App" class="rounded-md mb-4 h-40 w-full object-cover">
+        <h3 class="text-xl font-semibold mb-2">Stopwatch App</h3>
+        <p class="text-gray-400 mb-4">A minimal stopwatch web app with countdown and timer features, animated UI, and responsive design. Built with HTML, CSS, and JS.</p>
+        <div class="flex gap-4">
+          <a href="https://stop-and-countdown-watcher.netlify.app/" class="text-teal-400 hover:underline">Live Demo</a>
+          <a href="#" class="text-teal-400 hover:underline">GitHub</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- Resume Section -->
+<section id="resume" class="py-20 bg-[#010C0B] text-white">
+  <div class="max-w-5xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-6">Resume</h2>
+    <p class="text-gray-300 mb-6">
+      You can view or download my resume below to learn more about my skills, experience, and education.
+    </p>
+
+    <!-- Buttons -->
+    <div class="flex justify-center gap-6 mb-12 flex-wrap">
+      <a 
+        href="Parv Chaudhary resume.pdf" 
+        target="_blank" 
+        class="px-6 py-3 bg-teal-400 text-black font-semibold rounded-md hover:bg-teal-300 transition"
+      >
+        View Resume
+      </a>
+      <a 
+        href="Parv Chaudhary resume.pdf" 
+        download 
+        class="px-6 py-3 border border-teal-400 text-teal-300 rounded-md hover:bg-teal-400 hover:text-black transition"
+      >
+        Download Resume
+      </a>
+    </div>
+
+    <!-- Embedded Preview -->
+    <div class="w-full h-[700px] bg-white rounded-md shadow-xl overflow-hidden">
+      <iframe 
+        src="Parv Chaudhary resume.pdf" 
+        class="w-full h-full" 
+        frameborder="0"
+      ></iframe>
+    </div>
+  </div>
+</section>
+</section>
+
+    <!-- Footer -->
+    <footer class="bg-[#000] py-8 text-center">
+      <div class="flex justify-center space-x-6 mb-4">
+        <a href="https://github.com/Parvchaudhary040" class="hover:text-teal-400">GitHub</a>
+        <a href="https://www.linkedin.com/in/parv-chaudhary-680306329/" class="hover:text-teal-400">LinkedIn</a>
+        <a href="https://www.instagram.com/parvchaudhary040/" class="hover:text-teal-400">Instagram</a>
+      </div>
+      <p class="text-sm text-gray-500">&copy; 2025 Parv Chaudhary. All rights reserved.</p>
+    </footer>
+<script>
+  const matrixPattern = document.getElementById("matrixPattern");
+  const columnWidth = 25; // Width per column
+  const totalColumns = Math.ceil(window.innerWidth / columnWidth);
+
+  for (let i = 0; i < totalColumns; i++) {
+    const column = document.createElement("div");
+    column.className = "matrix-column";
+    column.style.left = `${i * columnWidth}px`;
+    column.style.animationDelay = `${-(Math.random() * 3 + 1).toFixed(1)}s`;
+    column.style.animationDuration = `${(Math.random() * 2 + 2.5).toFixed(1)}s`;
+    matrixPattern.appendChild(column);
+  }
+</script>
+  </body>
+</html>
